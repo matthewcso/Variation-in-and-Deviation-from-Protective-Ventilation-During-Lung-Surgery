@@ -21,7 +21,6 @@ preprocessed_waves/
 
 # Notebooks and checkpoints
 .ipynb_checkpoints/
-*.ipynb
 
 # Common data and documents (non-code)
 *.csv
