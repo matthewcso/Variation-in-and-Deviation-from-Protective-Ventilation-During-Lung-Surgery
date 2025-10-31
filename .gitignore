@@ -1,0 +1,61 @@
+# Project data directories
+data
+OLV Waves Reupload
+outputs
+preprocessed_waves
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Outputs and generated data
+outputs/
+preprocessed_waves/
+
+# Notebooks and checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# Common data and documents (non-code)
+*.csv
+*.tsv
+*.txt
+*.xlsx
+*.xls
+*.ods
+*.pdf
+*.sav
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+
+# Logs and databases
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
+*.env
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.7z
