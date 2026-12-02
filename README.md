@@ -32,7 +32,6 @@ Because raw high-resolution Datex-Ohmeda / iXTrend numeric (`1 Hz`) and waveform
 
 - **Corresponding Author:** Biniam Kidane, MD, MSc (`bkidane@hsc.mb.ca`; `b.kidane@alumni.utoronto.ca`), Health Sciences Centre, University of Manitoba, GE-611, 820 Sherbrook St, Winnipeg, MB R3A 1R9, Canada.
 - **Secondary Contact:** Matthew C. So, MD (`som1@myumanitoba.ca`), Department of Radiology, Rady Faculty of Health Sciences, University of Manitoba.
-- **Data Archiving / Deletion Expiration Date:** `YYYYMMDD` *(update to match active REB retention schedule)*.
 
 ## Getting Started
 
