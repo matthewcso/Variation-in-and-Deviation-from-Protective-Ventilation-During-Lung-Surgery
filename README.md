@@ -75,10 +75,6 @@ conda env create -f environment_r.yml
 
 - **Primary Publication:** So MC, Machado de Souza C, Buduhan G, Srinathan SK, Tan L, Kidane B. Variation in and deviation from protective ventilation during lung surgery. *JTCVS Techniques*. 2026;35:102134. https://doi.org/10.1016/j.xjtc.2025.10.010 *(published February 2026; open access CC BY 4.0; local PDF at `manuscripts_pdf/PIIS2666250725004699.pdf`)*.
 
-## Contributing
-
-Report statistical questions, data discrepancies, or bugs through GitHub issues or pull requests. Before opening a pull request, run `pytest -v` and `python -m utils.shush_audit`, verify no clinical files under `data/` appear in `git status`, and consult [`AGENTS.md`](AGENTS.md) for project conventions.
-
 ## Notes
 
 - **Missing Outcome & Covariate Completeness:** Of N = 225 patients with intraoperative ventilator data, 15 lack adjudicated PPC status (n = 210 evaluated for PPC: 50 PPC, 160 No PPC), and complete-case multivariable PPC GLMs evaluate n = 155 patients (41 PPC events) primarily due to missing preoperative DLCO and spirometry.
