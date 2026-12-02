@@ -1,60 +1,42 @@
-# Project data directories
-data
-OLV Waves Reupload
-outputs
-preprocessed_waves
+# Clinical data & PHI exclusions (never commit)
+data/
+data/raw/*
+!data/raw/README.md
+master_sheet*.xls
+master_sheet*.xlsx
+*.xls
+*.xlsx
+*.sav
+*.nii
+*.nii.gz
+OLV Waves Reupload/
+preprocessed_waves/
+outputs/
+new_repo_style_guide/
 
-# Python
+# Word manuscripts, reviewer responses, blue-edit copies & Word-discussion scripts
+manuscripts_word/
+results/final/manuscript_included/
+09_sync_manuscript_word.py
+tests/test_manuscript_sync.py
+~$*.docx
+
+# Intermediate patient-level CSVs & serialized models
+results/intermediate/
+results/*/intermediate/
+*.rds
+*.joblib
+
+# Windows NTFS alternate data streams
+*:Zone.Identifier
+
+# Python & notebook caches
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
 
-# R
+# R session artifacts
 .Rhistory
 .RData
 .Rproj.user/
-
-# Outputs and generated data
-outputs/
-preprocessed_waves/
-
-# Notebooks and checkpoints
-.ipynb_checkpoints/
-
-# Common data and documents (non-code)
-*.csv
-*.tsv
-*.txt
-*.xlsx
-*.xls
-*.ods
-*.pdf
-*.sav
-
-# Images
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.svg
-
-# Logs and databases
-*.log
-*.sqlite
-*.sqlite3
-*.db
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Environment and secrets
-.env
-*.env
-
-# Archives
-*.zip
-*.tar
-*.gz
-*.7z
